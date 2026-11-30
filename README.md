@@ -8,61 +8,61 @@ Pada 30 November 2026, pemeriksaan mencocokkan domain akhir, nama brand, judul h
 
 ### 1. Komiku
 
-**Beranda:** [Komiku](https://indokomiku.com/) · `indokomiku.com`
+**Beranda:** [situs baca komik bahasa Indonesia](https://indokomiku.com/) · `indokomiku.com`
 
 Judul halaman menyebut komik, manga, manhwa, dan manhua. Pemeriksaan beranda menemukan kolom pencarian serta daftar seri berlabel genre dan nomor bab.
 
 ### 2. Mangaku
 
-**Beranda:** [Mangaku](https://indomangaku.com/) · `indomangaku.com`
+**Beranda:** [katalog manga dan manhwa](https://indomangaku.com/) · `indomangaku.com`
 
 Navigasi awal menyediakan pintasan Action, Romance, Fantasy, dan Isekai. Kolom pencarian judul juga terlihat di halaman depan.
 
 ### 3. Komikcast
 
-**Beranda:** [Komikcast](https://indokomikcast.com/) · `indokomikcast.com`
+**Beranda:** [situs komik dengan kategori genre](https://indokomikcast.com/) · `indokomikcast.com`
 
 Bagian Jelajahi dan Genre Populer tercantum dalam HTML beranda. Klaim promosi tentang kecepatan pembaruan atau resolusi gambar belum diuji.
 
 ### 4. Westmanga
 
-**Beranda:** [Westmanga](https://indowestmanga.com/) · `indowestmanga.com`
+**Beranda:** [situs manga, manhwa, dan manhua](https://indowestmanga.com/) · `indowestmanga.com`
 
 Judul beranda menyebut manga, manhwa, dan manhua. Bagian Genre Unggulan terlihat pada halaman yang diperiksa.
 
 ### 5. KomikIndo
 
-**Beranda:** [KomikIndo](https://komikidn.com/) · `komikidn.com`
+**Beranda:** [situs komik dengan menu Rak](https://komikidn.com/) · `komikidn.com`
 
 Kolom pencarian, pintasan genre, dan tautan Rak terlihat di beranda. Penyimpanan koleksi antarsesi dan antarperangkat belum diuji.
 
 ### 6. Kiryuu
 
-**Beranda:** [Kiryuu](https://indokiryuu.com/) · `indokiryuu.com`
+**Beranda:** [beranda komik terjemahan](https://indokiryuu.com/) · `indokiryuu.com`
 
 HTML beranda memuat tombol Cari dan memperkenalkan situs sebagai katalog komik terjemahan Indonesia. Cakupan seri per genre belum dihitung.
 
 ### 7. Shinigami
 
-**Beranda:** [Shinigami](https://indoshinigami.com/) · `indoshinigami.com`
+**Beranda:** [katalog komik berdasarkan genre](https://indoshinigami.com/) · `indoshinigami.com`
 
 Menu Koleksi, kolom pencarian, dan genre seperti Action, Fantasy, dan Romance terlihat pada beranda.
 
 ### 8. ManhwaIndo
 
-**Beranda:** [ManhwaIndo](https://manhwaind.com/) · `manhwaind.com`
+**Beranda:** [situs baca manhwa Indonesia](https://manhwaind.com/) · `manhwaind.com`
 
 Manhwa menjadi fokus judul halaman. Pemeriksaan ini belum memastikan asal, lisensi, atau kelengkapan seluruh judul yang tampil.
 
 ### 9. Manhwalist
 
-**Beranda:** [Manhwalist](https://listwanhwa.com/) · `listwanhwa.com`
+**Beranda:** [daftar pembaruan manhwa](https://listwanhwa.com/) · `listwanhwa.com`
 
 Judul beranda menyebut daftar pembaruan manhwa, manga, dan manhua. Tanggal rilis asli dan selisih waktu pembaruan belum diukur.
 
 ### 10. MGKomik
 
-**Beranda:** [MGKomik](https://mgkomikindo.com/) · `mgkomikindo.com`
+**Beranda:** [baca manga dan manhua](https://mgkomikindo.com/) · `mgkomikindo.com`
 
 Halaman depan mencantumkan komik, manga, manhwa, dan manhua. Status tamat dan rentang bab harus diperiksa pada masing-masing seri.
 
