@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-
-# Beritahu lokasi sitemap kamu
 Sitemap: https://mediainfo-jkt.github.io/news/sitemap.xml
