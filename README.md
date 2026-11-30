@@ -19,12 +19,6 @@ Repositori ini dikelola dengan struktur yang rapi untuk mendukung kecepatan akse
 ## 🔗 Navigasi Utama & Referensi
 Anda dapat mengakses laporan mendalam kami melalui tautan berikut:
 * [Laporan Krisis Banjir Rob Jakarta 2026](https://mediainfo-jkt.github.io/news/)
-* [Navigasi Risiko & Ketidakpastian](https://mediainfo-jkt.github.io/news/Memetakan-Pola-Ritme-dan-Navigasi-Risiko-di-Tengah-Ketidakpastian-Tempo.html)
-* [Laporan game terbaik 2026](https://mediainfo-jkt.github.io/news/gameterbaik.html)
-
-### Sumber Terkait
-Sebagai bagian dari pengembangan informasi terintegrasi, kami juga merujuk pada partner penyedia data di:
-* [alexavegas](https://alexavegas.it.com) — Mitra referensi data dan informasi sistemik.
 
 ---
 
